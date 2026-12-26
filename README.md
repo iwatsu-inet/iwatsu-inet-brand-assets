@@ -3,7 +3,7 @@
 岩通アイネット株式会社の企業ロゴ、および「IT Infrastructure Standardization」「ICT Infrastructure Implementation」のプロダクトロゴの、公開配信用の写しである。HTML等から公開URLで参照するために置く。
 
 - 正本：`iwatsu-inet/iwatsu-inet-design-system`（非公開）、ブランチ `design-system-v2.1-visual-language`。対応するcommitとファイルごとのGit blobは `manifest.json` に記録する。本リポジトリのファイルは、正本と同一のバイト列である。
-- 公開の判断：都知事、2026-12-26（外部公開を承認）。
+- 公開の判断：都知事、2026-12-26（外部公開を承認）。決定記録：Design System `90_evidence/decisions/2026-12-26-brand-assets-public-hosting.md`（`HD-DESIGN-20261226-BRAND-ASSETS-PUBLIC-HOSTING`）。
 - 権利：公開は利用許諾ではない。著作権・商標その他の権利は岩通アイネット株式会社に帰属する。All rights reserved. 当社および当社が認めた制作物以外での使用を許諾しない。
 
 ## 使い方の規則（要点）
