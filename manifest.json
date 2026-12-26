@@ -1,0 +1,147 @@
+{
+  "source_repository": "iwatsu-inet/iwatsu-inet-design-system",
+  "source_branch": "design-system-v2.1-visual-language",
+  "source_ref": "a429b4507314c607a9b127df779a0834592a2d47",
+  "assets": [
+    {
+      "path": "back-cover/garden_plan_illustration.svg",
+      "source_path": "working/v2.1/wordmark/back-cover/garden_plan_illustration.svg",
+      "git_blob": "76aad292868c480c915c8cc35c72775e544e8bbe"
+    },
+    {
+      "path": "corporate/iwatsu-inet-logo.svg",
+      "source_path": "protocol/iwatsu-inet-logo.svg",
+      "git_blob": "a96ba672e05ba6d135f50e50bd3b51a1f4fe3e12"
+    },
+    {
+      "path": "implementation/icon_ICT_impl_square_flat.svg",
+      "source_path": "working/v2.1/wordmark/implementation/icon_ICT_impl_square_flat.svg",
+      "git_blob": "5a40735d30bebf716404743ccef233f0f3c7dcba"
+    },
+    {
+      "path": "implementation/mark_ICT_impl_color_flat.svg",
+      "source_path": "working/v2.1/wordmark/implementation/mark_ICT_impl_color_flat.svg",
+      "git_blob": "7c6d2d85b3130fe68d4f7927d5439c218d3a746c"
+    },
+    {
+      "path": "implementation/mark_ICT_impl_color_gloss.svg",
+      "source_path": "working/v2.1/wordmark/implementation/mark_ICT_impl_color_gloss.svg",
+      "git_blob": "386652891a7dd9f249c163d5f652a44c1919640f"
+    },
+    {
+      "path": "implementation/mark_ICT_impl_mono.svg",
+      "source_path": "working/v2.1/wordmark/implementation/mark_ICT_impl_mono.svg",
+      "git_blob": "fa5991a7d3c932ed1bb71d61b5b1d45f676ef250"
+    },
+    {
+      "path": "implementation/mark_ICT_impl_solid.svg",
+      "source_path": "working/v2.1/wordmark/implementation/mark_ICT_impl_solid.svg",
+      "git_blob": "407a4bed2c66b6fab3bdc22d1e0c980d4aa5eded"
+    },
+    {
+      "path": "implementation/mark_ICT_impl_white.svg",
+      "source_path": "working/v2.1/wordmark/implementation/mark_ICT_impl_white.svg",
+      "git_blob": "f108a5dc57a7c9d739d8b46b2c3a526b22ad4df0"
+    },
+    {
+      "path": "implementation/wordmark_ICT_impl_compact_color_flat.svg",
+      "source_path": "working/v2.1/wordmark/implementation/wordmark_ICT_impl_compact_color_flat.svg",
+      "git_blob": "625d4e94c208a3faa5b9700513980da0d957b797"
+    },
+    {
+      "path": "implementation/wordmark_ICT_impl_compact_color_gloss.svg",
+      "source_path": "working/v2.1/wordmark/implementation/wordmark_ICT_impl_compact_color_gloss.svg",
+      "git_blob": "9d122c50dfa27bbf3a72ae09984103da8e690e77"
+    },
+    {
+      "path": "implementation/wordmark_ICT_impl_compact_mono.svg",
+      "source_path": "working/v2.1/wordmark/implementation/wordmark_ICT_impl_compact_mono.svg",
+      "git_blob": "b56b1ec9b252995a6c0b427ab7722898fb90c83c"
+    },
+    {
+      "path": "implementation/wordmark_ICT_impl_compact_solid.svg",
+      "source_path": "working/v2.1/wordmark/implementation/wordmark_ICT_impl_compact_solid.svg",
+      "git_blob": "abad3a8a895029e4029ba02bd75ed0b937e1d7c6"
+    },
+    {
+      "path": "implementation/wordmark_ICT_impl_compact_white.svg",
+      "source_path": "working/v2.1/wordmark/implementation/wordmark_ICT_impl_compact_white.svg",
+      "git_blob": "e6cf0205b6bdf1577d377a33a70b4e9a176a3ced"
+    },
+    {
+      "path": "implementation/wordmark_ICT_impl_full_color_flat.svg",
+      "source_path": "working/v2.1/wordmark/implementation/wordmark_ICT_impl_full_color_flat.svg",
+      "git_blob": "eb4fac0d8bcd9a5218863eba4a18f6fb60ce7412"
+    },
+    {
+      "path": "implementation/wordmark_ICT_impl_full_color_gloss.svg",
+      "source_path": "working/v2.1/wordmark/implementation/wordmark_ICT_impl_full_color_gloss.svg",
+      "git_blob": "a418ab4817dc7eae60e853b9e1f0edebf7c02cee"
+    },
+    {
+      "path": "standardization/icon_K1_square_flat.svg",
+      "source_path": "working/v2.1/wordmark/icon_K1_square_flat.svg",
+      "git_blob": "dfb3dd0e3de45f930781ed4e312899796f2bcc9b"
+    },
+    {
+      "path": "standardization/mark_K1_color_flat.svg",
+      "source_path": "working/v2.1/wordmark/mark_K1_color_flat.svg",
+      "git_blob": "95a4d2b693f0dcf20eebd78e3a54574de6dacbca"
+    },
+    {
+      "path": "standardization/mark_K1_color_gloss.svg",
+      "source_path": "working/v2.1/wordmark/mark_K1_color_gloss.svg",
+      "git_blob": "d81d2965d66957ac0e78f65039c4b03424475a0c"
+    },
+    {
+      "path": "standardization/mark_K1_mono_ink.svg",
+      "source_path": "working/v2.1/wordmark/mark_K1_mono_ink.svg",
+      "git_blob": "b971e3193ff25af6562fd6a9ca4d249859782504"
+    },
+    {
+      "path": "standardization/mark_K1_mono_ink_solid.svg",
+      "source_path": "working/v2.1/wordmark/mark_K1_mono_ink_solid.svg",
+      "git_blob": "4892e07b13b856f7472e563eb5de9cf7ad33664d"
+    },
+    {
+      "path": "standardization/mark_K1_mono_white.svg",
+      "source_path": "working/v2.1/wordmark/mark_K1_mono_white.svg",
+      "git_blob": "b002e59c7867ced79cb6c4e727c42f3f9f73f8ea"
+    },
+    {
+      "path": "standardization/wordmark_K1_compact_color_flat.svg",
+      "source_path": "working/v2.1/wordmark/wordmark_K1_compact_color_flat.svg",
+      "git_blob": "91766956b4b7a9b1871329a41169ea176edb4542"
+    },
+    {
+      "path": "standardization/wordmark_K1_compact_color_gloss.svg",
+      "source_path": "working/v2.1/wordmark/wordmark_K1_compact_color_gloss.svg",
+      "git_blob": "d2f5f8e303f2873285745213622283764f4124b3"
+    },
+    {
+      "path": "standardization/wordmark_K1_compact_mono_ink.svg",
+      "source_path": "working/v2.1/wordmark/wordmark_K1_compact_mono_ink.svg",
+      "git_blob": "9a9df3c07a2d215723fdd9aaa8504f9ba6c9c5e9"
+    },
+    {
+      "path": "standardization/wordmark_K1_compact_mono_ink_solid.svg",
+      "source_path": "working/v2.1/wordmark/wordmark_K1_compact_mono_ink_solid.svg",
+      "git_blob": "0a22f2bc1c427cb48704c216dee5594a4bdee80f"
+    },
+    {
+      "path": "standardization/wordmark_K1_compact_mono_white.svg",
+      "source_path": "working/v2.1/wordmark/wordmark_K1_compact_mono_white.svg",
+      "git_blob": "3717bbad85f43be21f372029412b77efa70da01f"
+    },
+    {
+      "path": "standardization/wordmark_K1_full_color_flat.svg",
+      "source_path": "working/v2.1/wordmark/wordmark_K1_full_color_flat.svg",
+      "git_blob": "a1995aa8b1581304a44321162d1f4bc2edd6bc72"
+    },
+    {
+      "path": "standardization/wordmark_K1_full_color_gloss.svg",
+      "source_path": "working/v2.1/wordmark/wordmark_K1_full_color_gloss.svg",
+      "git_blob": "0a504b7d5cfc3bb36b8aac17eb5fb616ac34d4d7"
+    }
+  ]
+}
